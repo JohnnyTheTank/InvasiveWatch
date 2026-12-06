@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | InvasiveWatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <div class="brand">
+                <h1><a href="index.html">InvasiveWatch</a></h1>
+                <p>Tracking Invasive Species in our Community</p>
+            </div>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="faq.html">FAQ</a>
+            </nav>
+            <div class="location-label" aria-hidden="true" style="visibility: hidden;">
+                Ann Arbor, Michigan
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <section class="dashboard-intro">
+            <h2>Frequently Asked Questions</h2>
+            <p>Learn where the observations come from, how to explore them, and what the map can tell you.</p>
+        </section>
+
+        <section class="faq-content" aria-label="Frequently asked questions">
+            <details>
+                <summary>What is InvasiveWatch?</summary>
+                <p>InvasiveWatch collects and visualizes iNaturalist observations of selected invasive species. The map and filters make reported observations easier to explore by location, species, and date. The project is intended as a supplementary resource for researchers, conservation professionals, and the public.</p>
+            </details>
+
+            <details>
+                <summary>What geographic area does the site cover?</summary>
+                <p>The current collection is configured for Ann Arbor, Michigan, using iNaturalist place ID 50095. The project report describes statewide Michigan coverage as a goal for future development; the current site should not be interpreted as a complete statewide map.</p>
+            </details>
+
+            <details>
+                <summary>Where do the observations come from?</summary>
+                <p>Observations come from iNaturalist, a community science platform. InvasiveWatch requests observations through the iNaturalist API and links map records back to their iNaturalist observation pages. The site does not collect sightings directly.</p>
+            </details>
+
+            <details>
+                <summary>What does “research grade” mean?</summary>
+                <p>The collector requests observations that iNaturalist classifies as research grade. This is the project's selected quality filter, but it does not guarantee that every identification is correct. Check the linked iNaturalist record and consult an expert when an identification matters.</p>
+            </details>
+
+            <details>
+                <summary>Which species are included?</summary>
+                <p>The collection configuration currently includes these 11 species:</p>
+                <ul>
+                    <li><i>Lonicera maackii</i></li>
+                    <li><i>Frangula alnus</i></li>
+                    <li><i>Rhamnus cathartica</i></li>
+                    <li><i>Carex kobomugi</i></li>
+                    <li><i>Achyranthes japonica</i></li>
+                    <li><i>Dioscorea polystachya</i></li>
+                    <li><i>Pueraria montana</i></li>
+                    <li><i>Ficaria verna</i></li>
+                    <li><i>Persicaria perfoliata</i></li>
+                    <li><i>Impatiens glandulifera</i></li>
+                    <li><i>Microstegium vimineum</i></li>
+                </ul>
+                <p>The map and species filter can only show observations currently present in the site's CSV dataset.</p>
+            </details>
+
+            <details>
+                <summary>How do I explore the map?</summary>
+                <p>Choose a species and/or a start and end date to filter observations. Select an observation in the list to locate it on the map. Marker colors identify species; the legend explains the colors. Turn on “Show Heat Map” to view areas with greater concentrations of the currently filtered observations. Use “Reset Filters” to clear the species and date selections.</p>
+            </details>
+
+            <details>
+                <summary>What does a lack of map markers mean?</summary>
+                <p>It means the current dataset has no matching reported observations to display. It does not prove that an invasive species is absent from that area. iNaturalist records depend on where people make observations, so coverage can be uneven and is not a substitute for systematic field surveys.</p>
+            </details>
+
+            <details>
+                <summary>How often is the data updated?</summary>
+                <p>There are no automatic updates at the moment. The goal is to update the data manually from the project maintainer's machine about once a week. When the collection script is run, it uses the last successful run date with an eight-day overlap and skips observation IDs already saved in the CSV.</p>
+            </details>
+
+            <details>
+                <summary>What are the project's development goals?</summary>
+                <p>Planned improvements include expanding reliable observation collection across Michigan, making recurring data updates more reliable, and improving how observations are categorized and displayed. Other goals include adding map display options, allowing users to export map or CSV data, improving the visualization of observation density, and highlighting potentially noteworthy observations or geographic patterns. These are future goals; they are not all available in the current site.</p>
+            </details>
+
+            <details>
+                <summary>Can I report a sighting through InvasiveWatch?</summary>
+                <p>Not currently. InvasiveWatch displays observations collected from iNaturalist but does not accept submissions. To contribute an observation, submit it through <a href="https://www.inaturalist.org/" target="_blank" rel="noopener noreferrer">iNaturalist</a> and include an accurate identification, date, and location.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-credit">
+            InvasiveWatch | Data provided by
+            <a href="https://www.inaturalist.org/"
+            target="_blank" rel="noopener noreferrer">
+                iNaturalist
+            </a>
+        </p>
+
+        <p class="footer-contact">
+            Contact Us:
+            <a href="mailto:stilesel@umich.edu">
+                stilesel@umich.edu
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
