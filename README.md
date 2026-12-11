@@ -1,5 +1,7 @@
 # InvasiveWatch
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=ann-arbor-invasive-plants)
+
 InvasiveWatch is a static website for exploring invasive-species observations in Ann Arbor, Michigan. It displays research-grade observations from iNaturalist on an interactive map, with species and date filters, observation details, summary statistics, and a heat map.
 
 The website files are in `docs/`. Its observation data is stored in `docs/data/observations.csv`. The `main.py` script collects observations from the iNaturalist API using the species and locations in `config/config.json`.
